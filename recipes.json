@@ -1,0 +1,32 @@
+{
+  "Simple eggs and flour dish 1": {
+    "title": "Simple eggs and flour dish 1",
+    "ingredients": [
+      "eggs",
+      "flour",
+      "milk"
+    ],
+    "steps": [
+      "Combine eggs, flour, milk in a bowl.",
+      "Mix until combined.",
+      "Cook or serve as appropriate."
+    ],
+    "servings": 1,
+    "notes": "Automatically generated offline fallback."
+  },
+  "Simple eggs and flour dish 2": {
+    "title": "Simple eggs and flour dish 2",
+    "ingredients": [
+      "eggs",
+      "flour",
+      "milk"
+    ],
+    "steps": [
+      "Combine eggs, flour, milk in a bowl.",
+      "Mix until combined.",
+      "Cook or serve as appropriate."
+    ],
+    "servings": 1,
+    "notes": "Automatically generated offline fallback."
+  }
+}
